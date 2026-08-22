@@ -77,9 +77,9 @@ bun run sync:community -- /path/to/main-threeui
 
 同步采用失败即终止策略，在生成公开导入图前过滤 Pro 与 Beta，保留全部免费元数据与可选项，移除受限字体资源，并写出：
 
-- `public/community-sync-report.json` —— 数量统计及逐组件的变体/控件一致性报告
-- `public/source-code.json` —— Code 标签页使用的 Community 源码包
-- `src/data/shaders.tsx` —— 仅含 Community 的目录与渲染器导入
+- [`public/community-sync-report.json`](https://github.com/MengTo/threeui/blob/main/public/community-sync-report.json) —— 数量统计及逐组件的变体/控件一致性报告
+- [`public/source-code.json`](https://github.com/MengTo/threeui/blob/main/public/source-code.json) —— Code 标签页使用的 Community 源码包
+- [`src/data/shaders.tsx`](https://github.com/MengTo/threeui/blob/main/src/data/shaders.tsx) —— 仅含 Community 的目录与渲染器导入
 
 私有的 ThreeUI 仓库在每次成功推送到 `main` 后都会运行此同步。空操作（no-op）同步将直接退出而不发布。变更会更新 `automation/community-sync` 分支并在此打开一个待审查的拉取请求。新增公开组件、变体或控件对应次版本（minor）发布；移除对应主版本（major）发布；兼容的源码变更对应补丁（patch）发布。合并带版本的同步拉取请求后，将通过带溯源信息的 npm 可信发布方式发布新包。
 
@@ -87,4 +87,4 @@ bun run sync:community -- /path/to/main-threeui
 
 ## 许可证
 
-应用代码、Community 组件代码，以及 ThreeUI 创作的 Community 图片采用 MIT 许可。打包的开源字体仍遵循 SIL 开放字体许可 1.1，打包的 Three.js 运行时文件仍为 MIT 许可。从 `https://threeui.com` 加载的远程目录缩略图与预览图不由本仓库再分发。详见 `ASSET-LICENSES.md`、`FONT-LICENSES.md` 与 `THIRD_PARTY_NOTICES.md`。
+应用代码、Community 组件代码，以及 ThreeUI 创作的 Community 图片采用 MIT 许可。打包的开源字体仍遵循 SIL 开放字体许可 1.1，打包的 Three.js 运行时文件仍为 MIT 许可。从 `https://threeui.com` 加载的远程目录缩略图与预览图不由本仓库再分发。详见 [`ASSET-LICENSES.md`](https://github.com/MengTo/threeui/blob/main/ASSET-LICENSES.md)、[`FONT-LICENSES.md`](https://github.com/MengTo/threeui/blob/main/FONT-LICENSES.md) 与 [`THIRD_PARTY_NOTICES.md`](https://github.com/MengTo/threeui/blob/main/THIRD_PARTY_NOTICES.md)。
